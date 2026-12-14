@@ -1,0 +1,2 @@
+export 'package:get_it/get_it.dart';
+export 'package:watch_it/src/watch_it.dart';
