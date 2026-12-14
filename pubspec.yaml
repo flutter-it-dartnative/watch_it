@@ -1,10 +1,15 @@
 name: watch_it
 description: The simple state management powered by get_it for DartNative. Observe changes of objects inside the get_it service locator and rebuild UI accordingly.
 version: 2.6.0
+maintainer: Thomas Burkhart (@escamoteur)
 homepage: https://github.com/flutter-it-dartnative/watch_it
 repository: https://github.com/flutter-it-dartnative/watch_it
 funding:
   - https://github.com/sponsors/escamoteur/
+
+screenshots:
+  - description: 'watch_it logo'
+    path: watch_it.png
 
 environment:
   sdk: "^3.10.0"

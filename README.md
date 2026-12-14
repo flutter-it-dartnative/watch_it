@@ -1,3 +1,13 @@
+<img align="left" src="https://github.com/flutter-it-dartnative/watch_it/blob/main/watch_it.png?raw=true" alt="watch_it logo" width="150" style="margin-left: -10px;"/>
+
+<div align="right">
+  <a href="https://www.buymeacoffee.com/escamoteur"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="28" width="120"/></a>
+  <br/>
+  <a href="https://github.com/sponsors/escamoteur"><img src="https://img.shields.io/badge/Sponsor-❤-ff69b4?style=for-the-badge" alt="Sponsor" height="28" width="120"/></a>
+</div>
+
+<br clear="both"/>
+
 # watch_it (DartNative)
 
 Simple, reactive state management powered by `get_it` for **DartNative** - drop-in compatible with Flutter's [`watch_it`](https://pub.dev/packages/watch_it).
